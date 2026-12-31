@@ -17,6 +17,9 @@ using UnityEngine;
 
 namespace MetaVoiceChat
 {
+    #if UNITY_6000_5_OR_NEWER
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+    #endif
     public class MetaVc : MonoBehaviour
     {
         private const string CodecTimeOverrunMessage = "Opus codec took too long this frame. It is recommended to decrease Opus complexity until this message is rare as long as you have a sensible max codec ms value chosen to maintain your desired fps.";
