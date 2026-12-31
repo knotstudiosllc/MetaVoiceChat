@@ -3,6 +3,9 @@ using System.Collections.Generic;
 
 namespace MetaVoiceChat.Utils
 {
+    #if UNITY_6000_5_OR_NEWER
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+    #endif
     public static class FixedLengthArrayPool<T>
     {
         private static readonly Dictionary<int, Stack<T[]>> pool = new();
